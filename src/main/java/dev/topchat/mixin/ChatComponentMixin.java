@@ -46,7 +46,7 @@ public class ChatComponentMixin {
         }
 
         int chatHeight = (int) Math.ceil(lines * lineHeight * options.chatScale().get());
-        return TOP_MARGIN + chatHeight + 40;
+return screenHeight / 4 + chatHeight + 40;
     }
 
     // Время появления строки: первое int-поле record'а или его родителя.

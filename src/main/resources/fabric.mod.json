@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "topchat",
+  "version": "1.0.0",
+  "name": "Top Chat",
+  "environment": "client",
+  "mixins": ["topchat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}
